@@ -1,38 +1,20 @@
-# Important information for Deadline 1
-
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** *(see course information at [Lovelace](http://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/))*
-
----
+# Project Plan
 <details>
 <summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
+This project aims to develop a comprehensive food delivery system that caters to both restaurant owners and customers. It will encompass a restaurant owner panel, a customer-facing website, and an admin panel for centralized management. The system will utilize REST APIs to facilitate data exchange and interactions between different user roles.
 </summary>
 
 <bloquote>
-This chapter must provide a good overview of the Web API that your group is going to develop during the course, and some insight into the (imaginary) microservice architecture it will be a part of. You should not focus in implementation aspects such as database structure,  interfaces or the request/responses formats. We recommend that you look into existing APIs (see Related work below) before writing the description for your own API.
-
-<h3>Chapter GOALS:</h3>
+<h3>GOALS:</h3>
 <ol>
-<li>Understand what is an API</li>
-<li>Describe the project topic API</li>
-<li>Describe how the API would be used as part of a larger architecture</li>
+<li>Create a user-friendly restaurant owner panel for managing menus, orders, and delivery settings.</li>
+<li>Develop an intuitive customer website for browsing menus, placing orders, and tracking delivery status.</li>
+<li>Establish an admin panel for managing users, restaurants, delivery zones, and system settings.</li>
+<li>Implement REST APIs to enable seamless communication between different components of the system.</li>
+<li>Integrate secure payment processing to handle online transactions.</li>
+<li>Ensure real-time order tracking and delivery updates for both customers and restaurant owners.</li>
 </ol>
 </bloquote>
-
-</details>
-
----
-
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 5 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 5 points after completing this Chapter. More detailed evaluation is provided in the evaluation sheet in Lovelace.
-</bloquote>
-
 </details>
 
 ---
@@ -41,104 +23,94 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 ## Overview
 <details>
 <summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
+The food delivery system will employ REST APIs to facilitate data exchange between different components. These APIs will follow the REST architectural principles, ensuring consistency, scalability, and flexibility.
 </summary>
 
-<bloquote>
 
-Describe the API you are going to implement. Also describe the larger imaginary architecture that would exist around that API - while you do not need to implement these other components, they will be helpful in imagining context for your API. Your API will be a component that stores, and offers an interface to, some important data in the larger ecosystem. Think about a larger system, and then take out one key piece to examine - this will be your API.
-
-Describe the API briefly and comment what is the main functionality that it exposes. Focus in the API not in any specific application that is using this API. Take into account that in the end, a WEB API is an encapsulated functionality as well as the interface to access that functionality. Remember that your API is just one part of a larger machine. It does not need to do everything. There will be other components in the system to do those things. This course focuses on creating a small API in detail - thinking too big from the start will drown you in work later. 
-
-A really short version of an overview for the RESTful Web API could be: 
-
-<em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] This API could exist as part of an online learning environment system where it is responsible for offering discussion forum features that can be included in other components of the learning environment. For example, a programming task (managed by a different component) can include its own discussion board managed by the discussion forum API[...]“</em>
-
-</bloquote>
+<h3>Primary APIs</h3>
+<ol>
+<li>User Management API: Allows creating, retrieving, updating, and deleting users (restaurant owners, customers, delivery personnel).</li>
+<li>Restaurant Management API: Enables managing restaurants (registration, menu creation, order management, delivery settings).</li>
+<li>Order Management API: Handles order creation, status updates, delivery tracking, and order completion.</li>
+<li>Payment Processing API: Facilitates secure online payment transactions through gateways like Stripe or PayPal.</li>
+<li>Delivery Management API: Manages delivery personnel assignment, order fulfillment, and real-time tracking.</li>
+</ol>
 
 </details>
-
----
-
-:pencil2: *Write your description here*
-
----
 
 
 ## Main concepts and relations
 <details>
 <summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
+The food delivery system encompasses five main concepts: restaurants, menus, orders, delivery personnel, and customers. These concepts represent the core components of the system and their interactions define the overall functionality.
 </summary>
 
-<bloquote>
-<strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users or other services. This section will be a guideline for choosing your resources to implement in Deadline 3. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
+## Entities:
+### Restaurants
+* Represent food establishments offering delivery services.
+* Manage menus, order fulfillment, and delivery settings.
+* Utilize the Restaurant Management API to interact with the system.
 
-A description of the main concepts for the Forum API could be: 
+### Menus
+* List available dishes, ingredients, prices, and descriptions for a specific restaurant.
+* Managed by restaurants within the Restaurant Management API.
+* Associated with specific restaurants through a one-to-many relationship.
 
-<em>"The API permits users send messages. The forum contains a list of categories and a list of users. Each category specifies a name, a description and a thread. A thread is [...]The forum may contain 0 or more categories… Each category may have 0 or more threads… Users can write and read messages to a forum thread. A user has a profile, basic information, activity information (stores, for instance, all the messages sent by a user, the messages marked as favorites). [...]The user history contains information of the last 30 messages sent by the user.[…]"</em>
+### Orders
+* Encapsulate a customer's food order, including items, quantity, customer details, and delivery address.
+* Managed by the Order Management API, encompassing order creation, status updates, delivery tracking, and order completion.
+* Assigned to a specific restaurant and a delivery personnel through distinct one-to-many relationships.
 
-Include a diagram which shows the relations among concepts.
+### Delivery Personnel
+* Individuals responsible for order pickup and delivery.
+* Managed by the Delivery Management API to receive orders, track delivery progress, and update customer and restaurant information.
+* Assigned to specific orders through a one-to-many relationship.
 
-This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
+### Customers
+* Represent individuals placing orders through the system.
+* Utilize the Order Management API to place orders, track order status, and manage their account information.
+* Place orders that are assigned to a specific restaurant and delivery personnel.
 
 
-</bloquote>
+## Relationships
 
+* **Restaurants and Menus:** A restaurant can have multiple menus, and each menu belongs to a single restaurant. This represents a one-to-many relationship between these two concepts.
+
+* **Orders and Restaurants:** An order is associated with a specific restaurant, and each restaurant can have multiple orders placed through the system. This represents a one-to-many relationship between orders and restaurants.
+
+* **Orders and Delivery Personnel:** An order is assigned to a delivery personnel for pickup and delivery, and each delivery personnel can have multiple orders assigned to them. This represents a one-to-many relationship between orders and delivery personnel.
+
+* **Orders and Customers:** An order is placed by a customer, and each customer can place multiple orders through the system. This represents a one-to-many relationship between orders and customers.
 </details>
-
----
-
-:pencil2: *Write your text here and draw the diagram*
-
----
 
 ## API uses
 <details>
 <summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
+Our API will be consumed by 3 different clients to ensure the functionality of each client independently still working as a single solution.
 </summary>
 
-<bloquote>
-Describe at least one client and one service that could use your Web API. You must explain here what is the functionality provided by the client/service, and how it uses the Web API to implement this functionality. 
-</bloquote>
+<h3>API Clients:</h3>
+<ol>
+<li><strong>Restaurant Owners:</strong> Use the Restaurant Management API to manage their restaurant profiles, menus, orders, and delivery settings.</li>
+<li><strong>Customers:</strong> Use the Order Management API to place orders, track order status, and manage their account information.</li>
+<li><strong>Admin:</strong> Utilizes the User Management, Restaurant Management, and Delivery Management APIs to oversee the entire system, manage users, restaurants, and delivery operations.</li>
+</ol>
 
 </details>
-
----
-
-:pencil2: *Write your text here*
 
 
 
 ## Related work
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
 
-<bloquote>
-Find at least one API that resembles the functionality provided by yours. Explain in detail the functionality provided by the API. Classify the API according to its type (RPC, CRUD REST, pure REST, hypermedia driven ...) justifying your selection. Provide at least one example client that uses this API.
+The food delivery system will draw inspiration from existing platforms like Uber Eats, Grubhub, and DoorDash.. It will incorporate their best practices and adapt them to suit the specific needs and requirements of our project. These platforms have established themselves as industry leaders, demonstrating effective approaches to restaurant management, order fulfillment, customer engagement, and operational efficiency. By understanding and adapting their best practices, our food delivery system aims to provide a user-friendly, reliable, and competitive solution for both restaurant owners and customers.
 
-The purpose of this task is to get more familiar with what an API is. This will be helpful in describing your own API. Therefore, it is recommended to do this section after you have decided the topic of your project but before writing your API description.
-</bloquote>
-
-</details>
-
----
-
-
-
-:pencil2: *Write your text here*
-
----
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Backend | Raisul Islam | 2 Week| 
+|Project UI/UX | Nazmul Mahmud| 1 Week| 
+|Frontend | Mohamadreza Sadeghi| 2 Week| 
+|Documentation | Mahdi Mehrpour Moghadam| 1 Week| 
 |||| 

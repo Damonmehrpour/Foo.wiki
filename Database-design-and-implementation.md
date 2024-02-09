@@ -84,7 +84,6 @@ Description: The "User" table represents user information with attributes such a
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|name|String|Any string with max length 30|Name of the user|not null|| 
 | id                | Integer              | Auto-incremented primary key           | Unique identifier      | Primary Key, Not Null    |                        |
 | created_at        | DATETIME             | Default: Current UTC datetime          | Creation timestamp     | Default Current UTC     |                        |
 | updated_at        | DATETIME             | Default: Current UTC datetime          | Last update timestamp  | Default Current UTC     |                        |

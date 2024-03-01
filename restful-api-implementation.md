@@ -54,10 +54,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+| Resource Name           | Resource URL            | Resource Description                                    | Supported Methods                  | Implemented |
+|-------------------------|-------------------------|---------------------------------------------------------|------------------------------------|--------------|
+| Root                    | `/`                     | Root endpoint that creates a user during startup.       | GET                                | Yes          |
+| User Authentication     | `/auth/login/`          | Endpoint for user authentication and token generation.  | POST                               | Yes          |
+| Restaurant Information  | `/restaurant/`          | Retrieve and update restaurant information for the authenticated user. | GET, POST                     | Yes          |
+| Items for a Restaurant  | `/items/{restaurant_id}/` | Retrieve items for a specific restaurant.              | GET                                | Yes          |
+| Create Item             | `/items/`               | Create a new item.                                      | POST                               | Yes          |
+| Update Item             | `/items/{item_id}/`     | Update an existing item.                                | PUT                                | Yes          |
+| Delete Item             | `/items/{item_id}/`     | Delete an existing item.                                | DELETE                             | Yes          |
+
 
 ---
 

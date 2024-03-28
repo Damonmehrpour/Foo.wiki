@@ -201,8 +201,10 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 </bloquote>
 </details>
-![image](https://github.com/Damonmehrpour/Foo/assets/60698413/8c6d7274-3e03-43c7-a9ef-a7ff6d18300e)<br>
-![image](https://github.com/Damonmehrpour/Foo/assets/60698413/c26d0c37-0e0a-4b9b-82d2-1bf963ac724b)<br>
+
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/8c6d7274-3e03-43c7-a9ef-a7ff6d18300e)
+
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/c26d0c37-0e0a-4b9b-82d2-1bf963ac724b)
 
 Login request the schema is LoginSchema <br>
 
@@ -262,9 +264,9 @@ Authorization: Token f8fd921f65cc4d9e9aabb73d050a4905 <br>
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Codes|Raisul Islam|10 Hours| 
+|Wiki Edits|Mahdi Mehrpour Moghadam|3 Hours| 
+|Documentation|Mohammadreza Sadeghi|2.5 Hour| 
+|Researching|Nazmul Mahmud|1 Hour| 
 
 

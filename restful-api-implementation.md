@@ -197,7 +197,14 @@ Write a short rationale of how URL converters are used, including your thoughts 
 :bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used JSON schema validation</strong>
 </summary>
 <bloquote>
-Write a short description of your JSON schemas, including key decision making for choosing how to validate each field. 
+Login request the schema is Login schema
+
+Login response The schema is Login response Schema
+
+All the Items schema is Item Response Schema
+
+All the restaurants API uses ResturantResponseSchema
+
 </bloquote>
 </details>
 
@@ -231,9 +238,16 @@ Explain your caching decisions here. Include an explanation for every GET method
 :bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you implemented authentication</strong>
 </summary>
 <bloquote>
-Explain your authentication scheme here. Describe the authentication requirements for each resource in your API, and your reasoning for the decisions. In addition, provide a plan for how API keys will be distributed, even if the distribution is not currently implemented.
-</bloquote>
-</details>
+We are using Token based authentication the token needs to be included in the header and the token authorization should look like this:
+Authorization: Token {{TOKEN}}
+{{TOKEN}} will be replaced by the token we acquire from the login API.
+Example format:
+GET https://foo-backend.cognix.tech/restaurant/
+Accept: application/json
+Authorization: Token f8fd921f65cc4d9e9aabb73d050a4905
+
+ </bloquote>
+</details>:
 
 ---
 

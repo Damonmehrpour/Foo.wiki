@@ -197,17 +197,21 @@ Write a short rationale of how URL converters are used, including your thoughts 
 :bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used JSON schema validation</strong>
 </summary>
 <bloquote>
-Login request the schema is Login schema
 
-Login response The schema is Login response Schema
-
-All the Items schema is Item Response Schema
-
-All the restaurants API uses ResturantResponseSchema
 
 </bloquote>
 </details>
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/8c6d7274-3e03-43c7-a9ef-a7ff6d18300e)<br>
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/c26d0c37-0e0a-4b9b-82d2-1bf963ac724b)<br>
 
+Login request the schema is LoginSchema <br>
+
+
+Login response The schema is LoginResponseSchema <br>
+
+All the Items schema is ItemResponseSchema <br>
+
+All the restaurants API uses ResturantResponseSchema <br>
 ---
 
 :pencil2: *Write your text here*
@@ -238,20 +242,20 @@ Explain your caching decisions here. Include an explanation for every GET method
 :bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you implemented authentication</strong>
 </summary>
 <bloquote>
-We are using Token based authentication the token needs to be included in the header and the token authorization should look like this:
-Authorization: Token {{TOKEN}}
-{{TOKEN}} will be replaced by the token we acquire from the login API.
-Example format:
-GET https://foo-backend.cognix.tech/restaurant/
-Accept: application/json
-Authorization: Token f8fd921f65cc4d9e9aabb73d050a4905
 
  </bloquote>
-</details>:
+</details>
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: We are using Token based authentication the token needs to be included in the header and the token authorization should look like this:<br>
+Authorization: Token {{TOKEN}} <br>
+{{TOKEN}} will be replaced by the token we acquire from the login API.<br>
+Example format:<br>
+GET https://foo-backend.cognix.tech/restaurant/ <br>
+Accept: application/json <br>
+Authorization: Token f8fd921f65cc4d9e9aabb73d050a4905 <br>
+
 
 ---
 

@@ -62,7 +62,9 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/496a98de-7769-4070-80f3-ac88e81d3856)
+
 
 ---
 

@@ -1,86 +1,87 @@
 # Project Plan
 <details>
 <summary>
-This project aims to develop a comprehensive food delivery system that caters to both restaurant owners and customers. It will encompass a restaurant owner panel, a customer-facing website, and an admin panel for centralized management. The system will utilize REST APIs to facilitate data exchange and interactions between different user roles.
+The project aims to build a system using FastAPI (backend) and plain JavaScript (frontend). It will handle user authentication, restaurant information (GET and UPDATE), and menu item management (ADD, DELETE, UPDATE, LIST, DELETEALL).
+
 </summary>
 
 <bloquote>
 <h3>GOALS:</h3>
-<ol>
-<li>Create a user-friendly restaurant owner panel for managing menus, orders, and delivery settings.</li>
-<li>Develop an intuitive customer website for browsing menus, placing orders, and tracking delivery status.</li>
-<li>Establish an admin panel for managing users, restaurants, delivery zones, and system settings.</li>
-<li>Implement REST APIs to enable seamless communication between different components of the system.</li>
-<li>Integrate secure payment processing to handle online transactions.</li>
-<li>Ensure real-time order tracking and delivery updates for both customers and restaurant owners.</li>
-</ol>
+
+- Enable secure user login and protect sensitive data.
+- Implement efficient CRUD operations for restaurant information.
+- Ensure seamless management of menu items with CRUD functionality.
+- Design an intuitive and responsive user interface for enhanced user experience.
+- Develop a scalable and optimized system for performance and growth.
+
+
 </bloquote>
 </details>
 
 ---
 
-# RESTful API description
+# RESTful API Description
+
 ## Overview
 <details>
-<summary>
-The food delivery system will employ REST APIs to facilitate data exchange between different components. These APIs will follow the REST architectural principles, ensuring consistency, scalability, and flexibility.
-</summary>
+<summary>Click to expand</summary>
 
-
-<h3>Primary APIs</h3>
-<ol>
-<li>User Management API: Allows creating, retrieving, updating, and deleting users (restaurant owners, customers, delivery personnel).</li>
-<li>Restaurant Management API: Enables managing restaurants (registration, menu creation, order management, delivery settings).</li>
-<li>Order Management API: Handles order creation, status updates, delivery tracking, and order completion.</li>
-<li>Payment Processing API: Facilitates secure online payment transactions through gateways like Stripe or PayPal.</li>
-<li>Delivery Management API: Manages delivery personnel assignment, order fulfillment, and real-time tracking.</li>
-</ol>
+The RESTful API being implemented serves as the backbone for a food delivery platform, providing essential functionalities for managing restaurants, menu items, and user authentication. In the larger imaginary architecture, this API acts as a key component within a comprehensive ecosystem aimed at facilitating online food ordering and delivery services. While other components handle tasks such as order processing, payment management, and delivery logistics, our API focuses specifically on restaurant and menu item management, as well as user authentication.
 
 </details>
 
+## API Functionalities
 
-## Main concepts and relations
-<details>
-<summary>
-The food delivery system encompasses five main concepts: restaurants, menus, orders, delivery personnel, and customers. These concepts represent the core components of the system and their interactions define the overall functionality.
-</summary>
+1. **User Authentication**:
+   - Allows users to securely authenticate themselves using credentials such as username and password. This ensures that only authorized users can access the platform's features and data.
 
-## Entities:
-### Restaurants
-* Represent food establishments offering delivery services.
-* Manage menus, order fulfillment, and delivery settings.
-* Utilize the Restaurant Management API to interact with the system.
+2. **Restaurant Management**:
+   - Provides endpoints for adding, updating, and retrieving restaurant information. This includes details such as restaurant name, location, contact information, and menu items offered.
 
-### Menus
-* List available dishes, ingredients, prices, and descriptions for a specific restaurant.
-* Managed by restaurants within the Restaurant Management API.
-* Associated with specific restaurants through a one-to-many relationship.
+3. **Menu Item Management**:
+   - Enables CRUD operations for managing menu items associated with registered restaurants. Users can add, update, delete, and list menu items to reflect changes in the restaurant's offerings.
 
-### Orders
-* Encapsulate a customer's food order, including items, quantity, customer details, and delivery address.
-* Managed by the Order Management API, encompassing order creation, status updates, delivery tracking, and order completion.
-* Assigned to a specific restaurant and a delivery personnel through distinct one-to-many relationships.
+4. **User Authorization**:
+   - Implements authorization mechanisms to control access to certain functionalities based on user roles and permissions. For example, only restaurant owners or administrators may have permission to add or update menu items.
 
-### Delivery Personnel
-* Individuals responsible for order pickup and delivery.
-* Managed by the Delivery Management API to receive orders, track delivery progress, and update customer and restaurant information.
-* Assigned to specific orders through a one-to-many relationship.
+5. **Data Validation and Error Handling**:
+   - Incorporates robust validation checks to ensure that incoming data meets specified criteria and adheres to defined schemas. Additionally, the API includes comprehensive error handling to provide informative responses in case of invalid requests or server-side errors.
 
-### Customers
-* Represent individuals placing orders through the system.
-* Utilize the Order Management API to place orders, track order status, and manage their account information.
-* Place orders that are assigned to a specific restaurant and delivery personnel.
+## Main Concepts and Relations
+
+### Overview
+This section outlines the main concepts of the primary API and describes the relationships among them. These concepts represent key entities and their interactions within the system.
+
+### Concepts
+1. **User**
+   - Represents a registered user of the platform.
+   - Contains basic information such as username, email, and password.
+
+2. **Authentication**
+   - Represents the process of verifying the identity of a user.
+   - Ensures secure access to user accounts and protected resources.
+   - Includes functionalities for user login.
+
+3. **Restaurant**
+   - Represents a restaurant registered on the platform.
+   - Contains information such as name, location, contact details, and menu items.
+
+4. **Menu Item**
+   - Represents an item available for ordering from a restaurant's menu.
+   - Contains attributes such as name, description, price, and availability status.
+
+### Relations
+- **User - Authentication**: Authentication is linked to user accounts to verify their identity during the login process.
+- **User - Restaurant**: Users may be associated with one restaurant, such as restaurant owners or managers.
+- **Restaurant - Menu Item**: Each restaurant can have multiple menu items listed for ordering.
+
+### Diagram
+
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/a72780ab-a9d2-4704-b08a-5cfc22e057ef)
+
+The diagram illustrates the relationships among the main 
 
 
-## Relationships
-
-* **Restaurants and Menus:** A restaurant can have multiple menus, and each menu belongs to a single restaurant. This represents a one-to-many relationship between these two concepts.
-
-* **Orders and Restaurants:** An order is associated with a specific restaurant, and each restaurant can have multiple orders placed through the system. This represents a one-to-many relationship between orders and restaurants.
-
-* **Orders and Delivery Personnel:** An order is assigned to a delivery personnel for pickup and delivery, and each delivery personnel can have multiple orders assigned to them. This represents a one-to-many relationship between orders and delivery personnel.
-
-* **Orders and Customers:** An order is placed by a customer, and each customer can place multiple orders through the system. This represents a one-to-many relationship between orders and customers.
 </details>
 
 ## API uses
@@ -101,8 +102,25 @@ Our API will be consumed by 3 different clients to ensure the functionality of e
 
 
 ## Related work
+#### 1. Existing Food Delivery Platforms:
+- **Wolt**: Wolt is a popular food delivery platform known for its user-friendly interface and wide selection of restaurants.
+- https://careers.wolt.com/en/blog/tech/how-we-manage-incidents-at-wolt
+- https://careers.wolt.com/en/blog/tech/prepare-for-scalability-events-at-wolt
+- **Foodora**: Foodora offers food delivery services in various cities worldwide, focusing on delivering high-quality meals from local restaurants.
+- https://tech.deliveryhero.com/decoding-the-journey-my-first-90-days-as-a-junior-frontend-engineer/
+- **Uber Eats**: Uber Eats is a subsidiary of Uber, providing on-demand food delivery from a wide range of restaurants.
+- https://www.uber.com/en-FI/blog/accounting-data-testing-strategies/?uclick_id=ea662dd4-b7dc-4a36-af65-501ce3bd5938
 
-The food delivery system will draw inspiration from existing platforms like Uber Eats, Grubhub, and DoorDash.. It will incorporate their best practices and adapt them to suit the specific needs and requirements of our project. These platforms have established themselves as industry leaders, demonstrating effective approaches to restaurant management, order fulfillment, customer engagement, and operational efficiency. By understanding and adapting their best practices, our food delivery system aims to provide a user-friendly, reliable, and competitive solution for both restaurant owners and customers.
+#### 2. Open-Source Food Delivery Projects:
+- **Open Food Network**: The Open Food Network is an open-source platform that connects farmers, producers, and consumers, enabling local food distribution.
+- https://github.com/anukulkarni9/Open-Food-Network
+- **ShareTheMeal**: ShareTheMeal is an open-source initiative developed by the United Nations World Food Programme, allowing users to donate meals to children in need around the world.
+
+#### 3. Academic Research:
+- **"A Survey of Food Delivery Platforms" (2020)**: This survey paper provides insights into the characteristics and functionalities of various food delivery platforms, analyzing their impact on consumer behavior.
+- **"Impact of Food Delivery Apps on Consumer Behavior" (2019)**: This study explores how food delivery apps influence consumer preferences and decision-making processes.
+
+
 
 
 

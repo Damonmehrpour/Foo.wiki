@@ -24,9 +24,25 @@ The project aims to build a system using FastAPI (backend) and plain JavaScript 
 
 ## Overview
 <details>
-<summary>Click to expand</summary>
+<summary>A RESTful API (Representational State Transfer) is an architectural style for designing networked applications. It operates on a simple request-response mechanism, where clients send requests to access or manipulate resources, and servers respond with the requested data or perform the necessary actions.</summary>
 
-The RESTful API being implemented serves as the backbone for a food delivery platform, providing essential functionalities for managing restaurants, menu items, and user authentication. In the larger imaginary architecture, this API acts as a key component within a comprehensive ecosystem aimed at facilitating online food ordering and delivery services. While other components handle tasks such as order processing, payment management, and delivery logistics, our API focuses specifically on restaurant and menu item management, as well as user authentication.
+ 
+
+RESTful APIs are based on a few key principles:
+
+1. **Resource-Based**: Resources, such as data objects or services, are identified by unique URIs (Uniform Resource Identifiers). Each resource can be represented in different formats, such as JSON or XML.
+
+2. **Uniform Interface**: REST APIs define a uniform interface between clients and servers, typically using standard HTTP methods like GET, POST, PUT, DELETE, etc., to perform CRUD (Create, Read, Update, Delete) operations on resources.
+
+3. **Stateless Communication**: Each request from a client to a server must contain all the information necessary to understand and process the request. This means that the server does not need to maintain session state between requests, which simplifies scalability and reliability.
+
+4. **Cacheable**: Responses from RESTful APIs can be cached to improve performance and reduce server load. Cache control headers can be used to specify caching behavior.
+
+5. **Layered System**: RESTful APIs are designed to support a layered architecture, where different components (such as load balancers, proxies, and gateways) can be added or removed without affecting the overall system.
+
+6. **Client-Server Architecture**: RESTful APIs separate the concerns of client and server, allowing them to evolve independently. This promotes a more scalable and maintainable architecture.
+
+Overall, RESTful APIs provide a flexible and scalable way to build distributed systems that can be easily integrated with various client applications and platforms.
 
 </details>
 
@@ -87,14 +103,34 @@ The diagram illustrates the relationships among the main
 ## API uses
 <details>
 <summary>
-Our API will be consumed by 3 different clients to ensure the functionality of each client independently still working as a single solution.
-</summary>
+The client frontend is a web application built using HTML, CSS, and JavaScript, incorporating token authentication for secure user access. It communicates with the server backend via a REST API using the fetch API, enabling seamless interaction with restaurant data.</summary>
 
 <h3>API Clients:</h3>
 <ol>
-<li><strong>Restaurant Owners:</strong> Use the Restaurant Management API to manage their restaurant profiles, menus, orders, and delivery settings.</li>
-<li><strong>Customers:</strong> Use the Order Management API to place orders, track order status, and manage their account information.</li>
-<li><strong>Admin:</strong> Utilizes the User Management, Restaurant Management, and Delivery Management APIs to oversee the entire system, manage users, restaurants, and delivery operations.</li>
+**Key Features:**
+
+1. **Token Authentication**:
+   - Users are authenticated using tokens, ensuring secure access to the application.
+
+2. **REST API Integration**:
+   - Utilizes the fetch API to interact with the server backend, enabling CRUD operations on restaurant data.
+
+3. **Retrieve Restaurant Info**:
+   - Users can retrieve information about restaurants from the server.
+
+4. **Update Restaurant Info**:
+   - Allows users to update existing restaurant details such as name, address, contact information, etc.
+
+5. **Create Items**:
+   - Users can add new menu items to the restaurant's menu.
+
+6. **Delete Items**:
+   - Provides functionality to delete specific menu items from the restaurant's menu.
+
+7. **Update Items**:
+   - Allows users to modify attributes of existing menu items, such as name, price, description, etc.
+
+Overall, the frontend provides an intuitive user interface for managing restaurant data efficiently, facilitating seamless interaction with the server backend through token authentication and RESTful API integration.
 </ol>
 
 </details>

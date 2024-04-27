@@ -214,11 +214,7 @@ Login response The schema is LoginResponseSchema <br>
 All the Items schema is ItemResponseSchema <br>
 
 All the restaurants API uses ResturantResponseSchema <br>
----
 
-:pencil2: *Write your text here*
-
----
 
 ### Caching
 

@@ -77,27 +77,24 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+
 
 ### Table: User
 Description: The "User" table represents user information with attributes such as name, email, hashed password, and role. It also includes timestamps for creation and updates, ensuring a record of user activity.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 | id                | Integer              | Auto-incremented primary key           | Unique identifier      | Primary Key, Not Null    |                        |
 | created_at        | DATETIME             | Default: Current UTC datetime          | Creation timestamp     | Default Current UTC     |                        |
 | updated_at        | DATETIME             | Default: Current UTC datetime          | Last update timestamp  | Default Current UTC     |                        |
 | name              | String               | Max length: 30                         | Name of the user        | Not Null                |                        |
 | email             | String               | Max length: 50, Unique                 | User's email address    | Unique, Index           |                        |
 | hashed_password   | String               |                                      | Hashed user password   | Not Null                |                        |
-| role              | Enum(UserRole)       | Default: CUSTOMER                      | User's role             | Default: CUSTOMER       |                        |
 | is_active         | Boolean              | Default: True                          | User's active status   | Default: True           |                        |
  
 ### Table: Token
 Description: The "Token" table manages authentication tokens associated with users, including the user's identifier, the token itself, and its expiration time. This table facilitates secure user authentication within the application.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 | id         | Integer   | Auto-incremented primary key      | Unique identifier       | Primary Key, Not Null |                    |
 | created_at | DATETIME  | Default: Current UTC datetime     | Creation timestamp      | Default Current UTC  |                    |
 | updated_at | DATETIME  | Default: Current UTC datetime     | Last update timestamp   | Default Current UTC  |                    |
@@ -136,12 +133,12 @@ Description: The "Item" table represents individual menu items within restaurant
 | price            | Numeric   | Precision: 10, Scale: 2, Not Null | Price of the item         | Not Null             |                          |
 | is_active        | Boolean   | Default: True                    | Item's active status      | Default: True        |                          |
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Diagrams:
 <br>
 
-![WhatsApp Image 2024-02-08 at 19 44 22](https://github.com/Damonmehrpour/Foo/assets/60698413/8f23db79-e354-4ebd-8773-dbed7a9f75d6)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/9c08d18d-4d8f-45f2-82ea-72ff099f8da7)
+
 
 <br>
 

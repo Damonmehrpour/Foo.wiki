@@ -107,7 +107,7 @@ The client frontend is a web application built using HTML, CSS, and JavaScript, 
 
 <h3>API Clients:</h3>
 <ol>
-**Key Features:**
+Key Features:
 
 1. **Token Authentication**:
    - Users are authenticated using tokens, ensuring secure access to the application.

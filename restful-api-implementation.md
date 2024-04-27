@@ -52,17 +52,19 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 ---
 
-:pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
+
 
 | Resource Name           | Resource URL            | Resource Description                                    | Supported Methods                  | Implemented |
 |-------------------------|-------------------------|---------------------------------------------------------|------------------------------------|--------------|
 | Root                    | `/`                     | Root endpoint that creates a user during startup.       | GET                                | Yes          |
 | User Authentication     | `/auth/login/`          | Endpoint for user authentication and token generation.  | POST                               | Yes          |
-| Restaurant Information  | `/restaurant/`          | Retrieve and update restaurant information for the authenticated user. | GET, POST                     | Yes          |
+| Get Information  | `/restaurant/`          | Retrieve  restaurant information for the authenticated user. | GET                       | Yes          |
+| Update Information  | `/restaurant/`          | Update restaurant information for the authenticated user. | PUT                      | Yes          |
 | Items for a Restaurant  | `/items/{restaurant_id}/` | Retrieve items for a specific restaurant.              | GET                                | Yes          |
 | Create Item             | `/items/`               | Create a new item.                                      | POST                               | Yes          |
 | Update Item             | `/items/{item_id}/`     | Update an existing item.                                | PUT                                | Yes          |
 | Delete Item             | `/items/{item_id}/`     | Delete an existing item.                                | DELETE                             | Yes          |
+| Delete All Items          | `/items/`     | Delete all items.                                | DELETE                             | Yes          |
 
 
 ---
@@ -157,7 +159,34 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+Addressability:
+        Each resource in the API is uniquely addressable by a URI. For example:
+            Login (POST): /login
+            Get Restaurant (GET): /restaurant/
+            Update Restaurant (PUT): /restaurants/
+            Add Item (POST): /items/
+            Get Items (GET): /items/{restaurant_id}/
+            Update Item (PUT): /items/{item_id}
+            Delete Item (DELETE): /items/{item_id}
+        These URIs provide clear and unambiguous endpoints for accessing specific resources.
+
+    Uniform Interface:
+        HTTP methods are used uniformly for CRUD operations:
+            Login (POST): Creates a new session for the user.
+            Get Restaurant (GET): Retrieves information about a specific restaurant.
+            Update Restaurant (PUT): Modifies details of an existing restaurant.
+            Add Item (POST): Creates a new item for the restaurant's menu.
+            Get Items (GET): Retrieves a list of items belonging to a specific restaurant.
+            Update Item (PUT): Modifies attributes of an existing item.
+            Delete Item (DELETE): Removes a specific item from the restaurant's menu.
+        These HTTP methods provide a consistent and predictable interface for interacting with resources.
+
+    Statelessness:
+        Each request to the API contains all the necessary information for the server to fulfill it, without relying on the server's previous state.
+        For example:
+            During the Login (POST) request, the user's credentials are included in the request body, and the server responds with an authentication token if the credentials are valid.
+            Subsequent requests, such as Get Restaurant (GET), Update Restaurant (PUT), Add Item (POST), etc., include the authentication token in the request headers for authentication and authorization purposes.
+            The server does not store any session state between requests; each request is processed independently based on the information provided in the request itself.
 
 ---
 

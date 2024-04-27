@@ -176,7 +176,12 @@ Description: The "Item" table represents individual menu items within restaurant
 
 ---
 
-Inside the database package there is a models.py which contains all the models and functions
+1-Inside the database package there is a models.py which contains all the models and functions<br>
+2-We have included the database.db 
+3-We have created the script and embedded the script at the start of the application when the application starts it automatically generated the tables if there is no table or database present.
+4&5-All the requirements and the dependencies are listed in the requirements.txt file
+
+
 
 ---
 

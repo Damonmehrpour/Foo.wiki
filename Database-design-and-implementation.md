@@ -98,7 +98,7 @@ Description: The "Token" table manages authentication tokens associated with use
 | id         | Integer   | Auto-incremented primary key      | Unique identifier       | Primary Key, Not Null |                    |
 | created_at | DATETIME  | Default: Current UTC datetime     | Creation timestamp      | Default Current UTC  |                    |
 | updated_at | DATETIME  | Default: Current UTC datetime     | Last update timestamp   | Default Current UTC  |                    |
-| user_id    | Integer   | Foreign Key: users.id             | User identifier         | Foreign Key(users)   | user.id            |
+| user_id    | Integer   | Foreign Key: users.id   OnDelete: Cascade OnUpdate:Cascade          | User identifier         | Foreign Key(users)   | user.id            |
 | token      | String    | Max length: 30, Not Null, Index   | Authentication token    | Not Null, Index      |                    |
 | expiry     | DATETIME  | Not Null                           | Token expiration time   | Not Null             |                    |
 
@@ -109,7 +109,7 @@ Description: The "Restaurant" table stores details about restaurants, including 
 | id              | Integer   | Auto-incremented primary key      | Unique identifier          | Primary Key, Not Null |                          |
 | created_at      | DATETIME  | Default: Current UTC datetime     | Creation timestamp         | Default Current UTC  |                          |
 | updated_at      | DATETIME  | Default: Current UTC datetime     | Last update timestamp      | Default Current UTC  |                          |
-| user_id         | Integer   | Foreign Key: users.id             | User identifier            | Foreign Key(users)   | user.id                 |
+| user_id         | Integer   | Foreign Key: users.id    OnDelete: Cascade OnUpdate:Cascade          | User identifier            | Foreign Key(users)   | user.id                 |
 | name            | String    | Max length: 30, Not Null          | Name of the restaurant     | Not Null             |                          |
 | email           | String    | Max length: 30, Not Null          | Email of the restaurant    | Not Null             |                          |
 | mobile          | String    | Max length: 30, Not Null          | Mobile number of restaurant | Not Null            |                          |
@@ -125,7 +125,7 @@ Description: The "Item" table represents individual menu items within restaurant
 | id               | Integer   | Auto-incremented primary key      | Unique identifier        | Primary Key, Not Null |                          |
 | created_at       | DATETIME  | Default: Current UTC datetime     | Creation timestamp       | Default Current UTC  |                          |
 | updated_at       | DATETIME  | Default: Current UTC datetime     | Last update timestamp    | Default Current UTC  |                          |
-| restaurant_id    | Integer   | Foreign Key: restaurants.id        | Restaurant identifier    | Foreign Key(restaurants) | restaurant.id         |
+| restaurant_id    | Integer   | Foreign Key: restaurants.id   OnDelete: Cascade OnUpdate:Cascade      | Restaurant identifier    | Foreign Key(restaurants) | restaurant.id         |
 | name             | String    | Max length: 30, Not Null          | Name of the item         | Not Null             |                          |
 | image            | String    | Max length: 100, Default: 'media/default.png' | Image of the item | Default: 'media/default.png' |                       |
 | description      | String    |                                 | Description of the item   |                       |                          |

@@ -80,7 +80,8 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/4b23f70d-f8d3-4302-8085-ac4fc70534ca)
+
 
 ---
 
@@ -121,7 +122,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/abbd38b5-cd9f-40e1-a347-53d239ef1e98)
+
 
 ## Client implementation
 

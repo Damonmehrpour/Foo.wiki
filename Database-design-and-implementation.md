@@ -176,7 +176,7 @@ Description: The "Item" table represents individual menu items within restaurant
 
 ---
 
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+Inside the database package there is a models.py which contains all the models and functions
 
 ---
 

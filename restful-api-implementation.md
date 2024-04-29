@@ -258,7 +258,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: We haven’t used any caching feature
 
 ---
 

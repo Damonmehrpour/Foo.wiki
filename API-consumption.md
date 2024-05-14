@@ -59,7 +59,37 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+# Restaurant Manager
+
+## Description
+Restaurant Manager is a web application designed to help restaurant owners manage their restaurant information and menu items efficiently. With Restaurant Manager, users can easily update their restaurant information, add new menu items, edit existing items, delete items, and view all items in a visually appealing format.
+
+## Goals of the Application
+
+### Efficient Management
+The primary goal of the application is to provide restaurant owners with a user-friendly interface to manage their restaurant information and menu items effectively.
+
+### Streamlined Operations
+By providing a centralized platform for restaurant management, the application aims to streamline restaurant operations and improve efficiency.
+
+## Functionality Provided by the RESTful API
+The Restaurant Manager application uses a RESTful API to interact with the backend server, which provides the following functionality:
+
+### User Authentication
+- Allows users to log in to the application securely.
+
+### Restaurant Information Management
+- View and update restaurant information.
+
+### Menu Item Management
+- Add new menu items.
+- Edit existing menu items.
+- Delete menu items.
+- View all menu items.
+
+### IP Geolocation
+- Utilizes an auxiliary service to detect the IP address from the request and retrieve geolocation information for that IP address.
+
 
 ---
 
@@ -201,7 +231,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/4bb5c035-e7b2-40d2-a369-6a9463219b9e)
 
 ---
 ## Auxiliary service implementation

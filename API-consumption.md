@@ -113,6 +113,49 @@ Provide a use case diagram of your application. For each case, specify which is 
 ![image](https://github.com/Damonmehrpour/Foo/assets/60698413/4b23f70d-f8d3-4302-8085-ac4fc70534ca)
 
 
+# API Resources
+
+## Login
+- **API Resource:** `/auth/login/`
+- **Method:** `POST`
+- **Functionality:** User authentication.
+
+## Get Restaurant
+- **API Resource:** `/restaurant/`
+- **Method:** `GET`
+- **Functionality:** Retrieve restaurant information.
+
+## Update Restaurant
+- **API Resource:** `/restaurant/`
+- **Method:** `PUT`
+- **Functionality:** Update restaurant information.
+
+## Add Item
+- **API Resource:** `/items/{restaurant_id}/`
+- **Method:** `POST`
+- **Functionality:** Add a new item to the menu.
+
+## Get Items
+- **API Resource:** `/items/`
+- **Method:** `GET`
+- **Functionality:** Retrieve all menu items.
+
+## Edit Item
+- **API Resource:** `/items/{item_id}/`
+- **Method:** `PUT`
+- **Functionality:** Edit an existing menu item.
+
+## Delete Item
+- **API Resource:** `/items/{item_id}/`
+- **Method:** `DELETE`
+- **Functionality:** Delete a menu item.
+
+## Delete All Items
+- **API Resource:** `/items/all/`
+- **Method:** `DELETE`
+- **Functionality:** Delete all menu items.
+
+
 ---
 
 
@@ -211,7 +254,37 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+# Auxiliary Service Description
+
+## Service Name: IP Geolocation Service
+
+### Description
+The IP Geolocation Service is an auxiliary service designed to provide geolocation information for a given IP address. It is used to enhance the functionality of the Restaurant Manager application by automatically detecting the geolocation of users accessing the application.
+
+### Functionality of the Service
+
+#### IP Geolocation Detection
+- The service receives requests containing IP addresses from the Restaurant Manager application.
+
+#### Geolocation Lookup
+- It performs a geolocation lookup for each IP address using a third-party geolocation service.
+
+#### Response Generation
+- The service generates a response containing the geolocation information (such as country, city, and coordinates) for each IP address.
+
+#### Response Delivery
+- The geolocation information is sent back to the Restaurant Manager application to be used as needed.
+
+### Interaction with the API and Client
+
+#### API Interaction
+- The Restaurant Manager API sends requests to the IP Geolocation Service containing the IP addresses of users accessing the application.
+- The service performs geolocation lookups for each IP address and sends the geolocation information back to the API.
+
+#### Client Interaction
+- The client application does not directly interact with the auxiliary service. Instead, it interacts with the Restaurant Manager API, which in turn interacts with the IP Geolocation Service as needed.
+- The client application may display location-based information based on the geolocation data provided by the API.
+
 
 ---
 

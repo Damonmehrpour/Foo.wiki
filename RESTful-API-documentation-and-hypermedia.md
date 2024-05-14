@@ -61,7 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/5284ad90-efbc-4beb-b946-2085283338cd)
 
 ---
 ## Hypermedia implementation 
@@ -138,7 +138,43 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+
+## Media Type
+**Media Type:** `application/vnd.hypermedia+json`
+
+**Reasoning:**
+The media type `application/vnd.hypermedia+json` is chosen because it clearly indicates that the API response follows the hypermedia format in JSON.
+
+## Custom Link Relations and their Justifications
+
+### User to Restaurant Relation
+- **Custom Link Relation:** `restaurant`
+- **Justification:** This relation is needed to establish a connection between a user and the restaurant associated with that user. Since there is no specific IANA relation for this purpose, a custom relation is required.
+
+### Restaurant to Items Collection Relation
+- **Custom Link Relation:** `items-all`
+- **Justification:** This relation is necessary for a restaurant to provide a link to all the items associated with it. While IANA provides a collection relation, it's generic and doesn't specify the type of collection. In this case, a specific relation for items collection is needed.
+
+## Achieving Connectedness in the API
+Connectedness in the API is achieved through hypermedia controls embedded within the responses. Each resource in the API contains hyperlinks to related resources using custom link relations.
+
+### User Entity
+- **restaurant relation:** Connects a user to the associated restaurant, ensuring users can navigate to their restaurant easily.
+
+### Restaurant Entity
+- **up relation:** Connects a restaurant back to its associated user, ensuring navigation from a restaurant back to its user.
+- **self relation:** Allows direct access to the restaurant resource.
+- **items-all relation:** Provides a link to all the items associated with the restaurant.
+
+### Items Entity
+- **item relation:** Allows navigation to individual items within the items collection.
+
+### Item Entity
+- **self relation:** Allows direct access to the item resource.
+- **edit relation:** Facilitates edit operations on the item.
+- **delete relation:** Facilitates delete operations on the item.
+- **collection relation:** Provides a link to the collection of items the item belongs to.
+
 
 
 ---
@@ -176,9 +212,7 @@ For all resources you must cover:
 
 ---
 
-
-:pencil2: <em>Put the link to your API documentation here</em>
-
+https://foo-backend.cognix.tech/docs
 
 ---
 

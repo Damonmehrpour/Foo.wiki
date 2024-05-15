@@ -230,7 +230,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/e34a0fd5-4e80-487f-849e-3b7d15b9d66f)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/1ac1cfb5-5d30-43b2-9bb7-21baca901ed6)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/414d9755-9de5-43bf-acc4-097cddda58e4)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/854ba290-b300-4b46-8f0c-a28ac879e323)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/a4395445-2e73-426a-b26a-f7d606f1e372)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/b5212a59-7a96-4015-9eed-7b3969609971)
+
 
 ---
 

@@ -219,7 +219,7 @@ https://foo-backend.cognix.tech/docs
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Codes|Raisul Islam|7 Hours| 
+|Wiki Edits and codes|Mahdi Mehrpour Moghadam|5 Hours| 
+|Documentation|Mohammadreza Sadeghi|3 Hour| 
+|Diagrams|Nazmul Mahmud|3 Hour| 

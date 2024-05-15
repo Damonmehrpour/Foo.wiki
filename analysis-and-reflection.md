@@ -198,8 +198,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|pylint integration|Raisul Islam|6 Hours| 
+|Wiki Edits and presentation|Mahdi Mehrpour Moghadam|6 Hours| 
+|Frontend documentation and codes|Mohammadreza Sadeghi|6 Hour| 
+|Test coverage and slides|Nazmul Mahmud|6 Hour|  

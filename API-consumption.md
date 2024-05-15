@@ -176,7 +176,13 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/67bba0ba-c44b-479e-ba6b-45000f4b6bab)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/b119b682-9377-4cae-8ea1-c106cecc6083)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/83ef2ac5-0894-4ab8-ad7c-0ad95b04663f)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/fb346d2a-4229-4911-812b-753ccdd54dc4)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/ec3f44bf-b075-40eb-aaf7-bfbedf128f64)
+![image](https://github.com/Damonmehrpour/Foo/assets/60698413/ac92b5b2-c770-4579-9efb-4b42e22fd49a)
+
 
 ---
 

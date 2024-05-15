@@ -192,7 +192,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+The exercises were good. The project documentation should contain an example project or example documentation for formatting and requirement purposes. It would be nice if have message broker requirements in any of the deliverables.
 ---
 
 ## Resources allocation

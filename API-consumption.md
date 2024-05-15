@@ -359,8 +359,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Testing|Raisul Islam|2 Hours| 
+|Wiki Edits and documentation and auxiliary service|Mahdi Mehrpour Moghadam|6 Hours| 
+|Codes|Mohammadreza Sadeghi|12 Hour| 
+|Testing and Diagrams|Nazmul Mahmud|4 Hour| 

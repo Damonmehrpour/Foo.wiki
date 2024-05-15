@@ -171,7 +171,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+The main difficulty was developing the frontend of the project because it was on the last deadline and we had to implement many things in a short amount of time and also in the course, the frontend was not focused on which made us more clueless about the whole thing. We think there should be more clear instructions on what the frontend part should have and how to implement those.
+On the other hand, The easiest part was getting the APIs ready which we think the amount of time and focus spent on this part was more than necessary as it was very easy to understand and implement.
 
 ---
 

@@ -64,7 +64,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | Create Item             | `/items/`               | Create a new item.                                      | POST                               | Yes          |
 | Update Item             | `/items/{item_id}/`     | Update an existing item.                                | PUT                                | Yes          |
 | Delete Item             | `/items/{item_id}/`     | Delete an existing item.                                | DELETE                             | Yes          |
-| Delete All Items          | `/items/`     | Delete all items.                                | DELETE                             | Yes          |
+| Delete All Items          | `/items/all/`     | Delete all items.                                | DELETE                             | Yes          |
 
 
 ---

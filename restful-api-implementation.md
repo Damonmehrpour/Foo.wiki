@@ -153,42 +153,37 @@ So far there was no error to solve.
 
 <bloquote>
 Explain briefly how your API meets REST principles. Focus specially in these three principles: <strong>Addressability, Uniform interface, Statelessness</strong>. Provide examples (e.g. how does each HTTP method work in your API). Note that Connectedness will be addressed in more depth in Deadline 4.
+<br>
+
+Addressability:<br>
+        Each resource in the API is uniquely addressable by a URI. For example:<br>
+            Login (POST): /login<br>
+            Get Restaurant (GET): /restaurant/<br>
+            Update Restaurant (PUT): /restaurants/<br>
+            Add Item (POST): /items/<br>
+            Get Items (GET): /items/{restaurant_id}/<br>
+            Update Item (PUT): /items/{item_id}<br>
+            Delete Item (DELETE): /items/{item_id}<br>
+        These URIs provide clear and unambiguous endpoints for accessing specific resources.<br>
+Uniform Interface:<br>
+        HTTP methods are used uniformly for CRUD operations:<br>
+            Login (POST): Creates a new session for the user.<br>
+            Get Restaurant (GET): Retrieves information about a specific restaurant.<br>
+            Update Restaurant (PUT): Modifies details of an existing restaurant.<br>
+            Add Item (POST): Creates a new item for the restaurant's menu.<br>
+            Get Items (GET): Retrieves a list of items belonging to a specific restaurant.<br>
+            Update Item (PUT): Modifies attributes of an existing item.<br>
+            Delete Item (DELETE): Removes a specific item from the restaurant's menu.<br>
+        These HTTP methods provide a consistent and predictable interface for interacting with resources.<br>
+Statelessness:<br>
+        Each request to the API contains all the necessary information for the server to fulfill it, without relying on the server's previous state.
+        For example:<br>
+            During the Login (POST) request, the user's credentials are included in the request body, and the server responds with an authentication token if the credentials are valid.<br>
+            Subsequent requests, such as Get Restaurant (GET), Update Restaurant (PUT), Add Item (POST), etc., include the authentication token in the request headers for authentication and authorization purposes.<br>
+            The server does not store any session state between requests; each request is processed independently based on the information provided in the request itself.<br>
 </bloquote>
 
 </details>
-
----
-
-Addressability:
-        Each resource in the API is uniquely addressable by a URI. For example:
-            Login (POST): /login
-            Get Restaurant (GET): /restaurant/
-            Update Restaurant (PUT): /restaurants/
-            Add Item (POST): /items/
-            Get Items (GET): /items/{restaurant_id}/
-            Update Item (PUT): /items/{item_id}
-            Delete Item (DELETE): /items/{item_id}
-        These URIs provide clear and unambiguous endpoints for accessing specific resources.
-
-    Uniform Interface:
-        HTTP methods are used uniformly for CRUD operations:
-            Login (POST): Creates a new session for the user.
-            Get Restaurant (GET): Retrieves information about a specific restaurant.
-            Update Restaurant (PUT): Modifies details of an existing restaurant.
-            Add Item (POST): Creates a new item for the restaurant's menu.
-            Get Items (GET): Retrieves a list of items belonging to a specific restaurant.
-            Update Item (PUT): Modifies attributes of an existing item.
-            Delete Item (DELETE): Removes a specific item from the restaurant's menu.
-        These HTTP methods provide a consistent and predictable interface for interacting with resources.
-
-    Statelessness:
-        Each request to the API contains all the necessary information for the server to fulfill it, without relying on the server's previous state.
-        For example:
-            During the Login (POST) request, the user's credentials are included in the request body, and the server responds with an authentication token if the credentials are valid.
-            Subsequent requests, such as Get Restaurant (GET), Update Restaurant (PUT), Add Item (POST), etc., include the authentication token in the request headers for authentication and authorization purposes.
-            The server does not store any session state between requests; each request is processed independently based on the information provided in the request itself.
-
----
 
 ## Extras
 
